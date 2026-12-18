@@ -1,0 +1,24 @@
+store,state,region,months_open,weekly_net_sales,weekly_orders,avg_order_value,on_time_pct,weekly_royalty
+Los Angeles,CA,West,64,16489.53,190,86.59,0.967,989.37
+Costa Mesa,CA,West,41,18609.93,203,91.26,0.926,1116.60
+Westlake Village,CA,West,33,13565.43,132,102.69,0.922,813.93
+Orange,CA,West,29,15791.85,166,94.66,0.933,947.51
+El Segundo,CA,West,26,18965.61,219,86.42,0.98,1137.94
+Sonoma,CA,West,22,18938.25,199,94.74,0.894,1136.30
+Mission Viejo,CA,West,19,18943.38,182,103.53,0.948,1136.60
+San Francisco West,CA,West,17,14089.00,138,101.95,0.915,845.34
+San Diego,CA,West,15,12513.61,136,91.45,0.94,750.82
+Redlands,CA,West,11,20514.11,217,94.42,0.938,1230.85
+Los Gatos,CA,West,8,12867.82,141,90.96,0.906,772.07
+North Scottsdale,AZ,Southwest,24,16270.65,184,87.97,0.934,976.24
+Tucson,AZ,Southwest,14,16473.06,171,96.16,0.985,988.38
+Gilbert,AZ,Southwest,9,17504.93,196,89.23,0.952,1050.30
+Denver,CO,Mountain,16,15183.80,171,88.44,0.907,911.03
+Boca Raton,FL,South,13,13782.05,134,102.52,0.953,826.92
+Orlando,FL,South,7,12621.70,135,93.02,0.948,757.30
+Indianapolis,IN,Midwest,12,13217.62,144,91.74,0.944,793.06
+Port Chester,NY,Northeast,10,8862.87,90,97.62,0.982,531.77
+Greenville,SC,South,6,8705.61,88,97.90,0.928,522.34
+Dallas Central,TX,Southwest,18,11539.08,131,87.44,0.939,692.34
+Austin West,TX,Southwest,5,12419.43,134,92.12,0.959,745.17
+Bellevue,WA,West,4,10972.50,117,93.01,0.942,658.35

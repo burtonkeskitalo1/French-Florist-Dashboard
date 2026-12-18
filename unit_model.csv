@@ -1,0 +1,11 @@
+line_item,cost_type,pct_of_revenue,monthly_fixed
+"Product COGS (stems, hard goods)",Variable,0.3400,
+"Delivery cost (driver, fuel, 3P)",Variable,0.0800,
+Card processing,Variable,0.0300,
+Royalty to franchisor,Variable,0.0600,
+Brand fund contribution,Variable,0.0200,
+Designer & shop labour,Fixed,,18000
+Rent & CAM,Fixed,,6500
+Utilities & insurance,Fixed,,1800
+"POS, phones, software",Fixed,,600
+"Other fixed (repairs, admin)",Fixed,,1500
